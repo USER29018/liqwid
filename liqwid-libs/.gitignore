@@ -1,0 +1,5 @@
+dist-newstyle
+.envrc
+result
+/.direnv/
+.pre-commit-config.yaml
